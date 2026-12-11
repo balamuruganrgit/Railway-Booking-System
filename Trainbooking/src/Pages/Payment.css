@@ -1,0 +1,169 @@
+/* Page background */
+body {
+  background: #f4f6f9;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* Main container */
+.payment-container {
+  max-width: 600px;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Title */
+.payment-container h2 {
+  margin-bottom: 10px;
+  font-size: 26px;
+  color: #5e9af4;
+}
+
+/* Fare */
+.payment-container .fare {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #084298;
+}
+
+/* Section heading */
+.payment-container h4 {
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #374151;
+}
+
+/* Payment options */
+.payment-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.payment-option:hover {
+  background: #f1f5f9;
+}
+
+.payment-option input {
+  accent-color: #2563eb;
+  cursor: pointer;
+}
+
+/* Highlight selected option */
+.payment-option input:checked + label {
+  font-weight: 600;
+  color: #2563eb;
+}
+
+/* Refund checkbox */
+.refund {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0;
+  font-size: 14px;
+  color: #374151;
+}
+
+.refund input {
+  accent-color: #2563eb;
+}
+
+/* Buttons */
+.pay-btn {
+  width: 100%;
+  padding: 14px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.pay-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Cancel button */
+.cancel-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 14px;
+  background: #e5e7eb;
+  color: #374151;
+  font-size: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.cancel-btn:hover {
+  background: #d1d5db;
+}
+
+/* QR section */
+.qr-section {
+  text-align: center;
+}
+
+.qr-section h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  color: #1f2937;
+}
+
+.qr-section img {
+  margin: 15px 0;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.qr-section p {
+  font-size: 15px;
+  color: #374151;
+  margin-bottom: 15px;
+}
+.qr-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+}
+.onlycancel-btn{
+   width: 100%;
+  margin-top: 10px;
+  padding: 14px;
+  background: #e5e7eb;
+  color: #374151;
+  font-size: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+.onlycancel-btn:hover {
+  background-color: #b02a37;
+  transform: translateY(-1px);
+}
+
+.onlycancel-btn:active {
+  transform: translateY(0);
+}
+
+.onlycancel-btn:disabled {
+  background-color: #e6a6ad;
+  cursor: not-allowed;
+}

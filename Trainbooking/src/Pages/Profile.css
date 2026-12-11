@@ -1,0 +1,15 @@
+.profile-overlay {
+  min-height: 100vh;
+  background: rgba(0, 0, 0, 0.4);  /* Dark overlay for readability */
+  padding: 2rem 0;
+  backdrop-filter: blur(2px);
+}
+
+.card {
+  backdrop-filter: blur(10px);
+  border-radius: 20px !important;
+}
+
+.profile-avatar {
+  border: 4px solid rgba(255,255,255,0.3);
+}
