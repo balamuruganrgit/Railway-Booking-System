@@ -23,10 +23,7 @@ import com.example.demo.RailwayService.TrainService;
 
 @RestController
 @RequestMapping("/api/trains")
-@CrossOrigin(
-	    origins = "http://localhost:5173",
-	    allowCredentials = "true"
-	)
+@CrossOrigin(origins = {"http://localhost:5173", "https://railway-booking-system-theta.vercel.app"})
 public class TrainController {
 
     @Autowired
