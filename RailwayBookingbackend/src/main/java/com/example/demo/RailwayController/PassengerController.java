@@ -14,7 +14,7 @@ import com.example.demo.RailwayService.PassengerService;
 
 @RestController
 @RequestMapping("/api/passengers")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {"http://localhost:5173", "https://railway-booking-system-theta.vercel.app"})
 
 public class PassengerController {
 

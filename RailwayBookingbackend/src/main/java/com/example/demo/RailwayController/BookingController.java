@@ -31,7 +31,7 @@ import jakarta.transaction.Transactional;
 
 @RestController
 @RequestMapping("/api/bookings")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {"http://localhost:5173", "https://railway-booking-system-theta.vercel.app"})
 public class BookingController {
 
     @Autowired private BookingService bookingService;
@@ -135,7 +135,7 @@ public class BookingController {
         return dto;
     }
     @DeleteMapping("/cancel/{pnr}")
-    @CrossOrigin(origins = "http://localhost:5173")
+    @CrossOrigin(origins = {"http://localhost:5173", "https://railway-booking-system-theta.vercel.app"})
     @Transactional
     public ResponseEntity<String> cancelBooking(@PathVariable String pnr) {
         try {
