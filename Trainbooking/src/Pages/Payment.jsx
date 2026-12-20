@@ -89,7 +89,7 @@ function Payment() {
     console.log("🚀 PAYMENT DATA:", paymentData);
     
     const response = await axios.post(
-      "http://localhost:8083/api/payments/confirm-payment",
+      "https://gracious-happiness-production-b1628b13.up.railway.app/api/payments/confirm-payment",
       paymentData
     );
     

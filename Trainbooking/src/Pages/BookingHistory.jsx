@@ -42,7 +42,7 @@ function BookingHistory() {
       console.log('🔥 Fetching for userId:', userIdNum);
       
       setLoading(true);
-      axios.get(`http://localhost:8083/api/bookings/user/${userIdNum}`)
+      axios.get(`https://gracious-happiness-production-b1628b13.up.railway.app/api/bookings/user/${userIdNum}`)
         .then(res => {
           console.log('🔥 Backend data:', res.data);
           
@@ -89,7 +89,7 @@ function BookingHistory() {
   const cancelBooking = async (pnr) => {
     if (window.confirm(`Cancel booking ${pnr}?`)) {
       try {
-        await axios.delete(`http://localhost:8083/api/bookings/cancel/${pnr}`);
+        await axios.delete(`https://gracious-happiness-production-b1628b13.up.railway.app/api/bookings/cancel/${pnr}`);
         alert(`✅ Booking ${pnr} cancelled successfully!`);
         // Refresh bookings
         window.location.reload();

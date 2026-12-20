@@ -31,7 +31,7 @@ function Register() {
 
     try {
       setLoading(true);
-      await axios.post("http://localhost:8083/api/users/register", {
+      await axios.post("https://gracious-happiness-production-b1628b13.up.railway.app/api/users/register", {
         username: form.username,
         email: form.email,
         mobile: form.mobile,

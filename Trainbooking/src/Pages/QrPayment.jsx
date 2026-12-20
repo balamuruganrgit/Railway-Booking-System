@@ -25,7 +25,7 @@ function QrPayment() {
   }, [seconds, navigate]);
 
   const paymentDone = async () => {
-    await axios.post("http://localhost:8083/api/payments/update", {
+    await axios.post("https://gracious-happiness-production-b1628b13.up.railway.app/api/payments/update", {
       bookingId,
       paymentMode: "UPI",
       status: "SUCCESS"

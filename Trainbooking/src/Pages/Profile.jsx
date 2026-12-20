@@ -14,7 +14,7 @@ function Profile() {
     const storedUser = JSON.parse(localStorage.getItem("user"));
     const userId = storedUser?.userId || 3;
     
-    axios.get(`http://localhost:8083/api/users/${userId}`)
+    axios.get(`https://gracious-happiness-production-b1628b13.up.railway.app/api/users/${userId}`)
       .then(res => {
         setUser(res.data);
         setFormData({
@@ -40,7 +40,7 @@ function Profile() {
   const handleSave = async () => {
     try {
       const userId = JSON.parse(localStorage.getItem("user"))?.userId;
-      await axios.put(`http://localhost:8083/api/users/${userId}`, formData);
+      await axios.put(`https://gracious-happiness-production-b1628b13.up.railway.app/api/users/${userId}`, formData);
       setUser({ ...user, ...formData });
       setEditing(false);
       alert("✅ Profile updated!");

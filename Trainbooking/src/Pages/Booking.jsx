@@ -27,7 +27,7 @@ function Booking() {
     }
 
     axios
-      .get("http://localhost:8083/api/trains/search", {
+      .get("https://gracious-happiness-production-b1628b13.up.railway.app/api/trains/search", {
         params: { source, destination, date },
       })
       .then((res) => {

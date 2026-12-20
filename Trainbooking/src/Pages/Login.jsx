@@ -20,7 +20,7 @@ function Login() {
 
     try {
       setLoading(true);
-      const res = await axios.post("http://localhost:8083/api/users/login", { email, password });
+      const res = await axios.post("https://gracious-happiness-production-b1628b13.up.railway.app/api/users/login", { email, password });
       localStorage.setItem("user", JSON.stringify(res.data));
       navigate("/home");
     } catch (err) {
